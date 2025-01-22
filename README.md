@@ -11,6 +11,6 @@ Feyona Zhang (ket6cc) \
 \
 See licenses.txt for usage rights
 
-Ethan Nguyen's Personal Contributions:
+Ethan Nguyen's Personal Contributions: \
 Designed a test script and gathered feedback from beta testers to improve website’s functionality.
 Developed numerous features and design elements of the web application.
